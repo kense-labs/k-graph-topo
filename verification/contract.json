@@ -1,0 +1,8 @@
+{
+  "scope": "64 节点内使用 Kahn 算法，多个零入度节点优先最小编号，遇环不发布部分排序。",
+  "domain": "三个节点含自环全部 512 个图，与六个排列构成的参考模型比较。",
+  "mutant": [
+    "    for j in g.n { var next = -1; for i in g.n { if degree[i] == 0 { next = i; break; } }",
+    "    for j in g.n { var next = -1; for i in g.n { if degree[i] != 0 { next = i; break; } }"
+  ]
+}
